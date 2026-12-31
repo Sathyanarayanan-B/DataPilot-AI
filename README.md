@@ -60,6 +60,20 @@ Business Answer Generation
 Final Answer + SQL Explanation
 ```
 
+## 📸 Application Screenshots
+
+### DataPilot AI – Application Interface
+
+![DataPilot AI Screenshot 1](screenshot/Screenshot%202026-12-31%20122453.png)
+
+### Business Question and AI Response
+
+![DataPilot AI Screenshot 2](screenshot/Screenshot%202026-12-31%20123318.png)
+
+### DataPilot AI – Database Analysis
+
+![DataPilot AI Screenshot 3](screenshot/Screenshot%202026-12-31%20135543.png)
+
 ## 🛠️ Technologies Used
 
 | Category | Technologies |
